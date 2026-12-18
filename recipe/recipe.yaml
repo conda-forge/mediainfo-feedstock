@@ -1,6 +1,6 @@
 context:
   name: mediainfo
-  version: "26.10"
+  version: "26.12"
 
 package:
   name: ${{ name }}
@@ -13,7 +13,7 @@ source:
       path: ./build/
     else:
       url: https://github.com/MediaArea/MediaInfo/archive/refs/tags/v${{ version }}.tar.gz
-      sha256: "33b0d63a9d4c16fe0579173bb2d1cb8d665f722875db791bac11ba881b5099bb"
+      sha256: "5b8201b2963a98e6a2441f18b7f02d73fdef05f8a652272cefc6a9b2f65e8251"
       target_directory: src
 
 build:
@@ -35,7 +35,7 @@ build:
 
           ninja -v -C build install
 
-  number: 1
+  number: 0
 
 requirements:
   build:
